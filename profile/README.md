@@ -1,4 +1,4 @@
-# Mobile app for tracking spotify user profile statistics
+# A mobile app that tracks your Spotify listening statistics
 
 <!--
 
